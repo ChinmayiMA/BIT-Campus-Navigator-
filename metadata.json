@@ -1,0 +1,6 @@
+{
+  "name": "BIT Campus Navigator",
+  "description": "Interactive 3D architectural campus navigator and floor-by-floor directory for Bangalore Institute of Technology (BIT), K.R. Road, Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
